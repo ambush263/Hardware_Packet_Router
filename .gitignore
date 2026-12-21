@@ -1,0 +1,60 @@
+# ---------- Vivado / Xilinx ----------
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.jou
+*.backup.log
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.gen/
+vivado/
+vivado_project/
+vivado*.zip
+webtalk*.jou
+webtalk*.log
+*.dcp
+*.bit
+*.bin
+*.ltx
+*.rpt
+
+# ---------- Simulators and waveforms ----------
+*.vcd
+*.fst
+*.wlf
+*.wdb
+*.vvp
+xsim.dir/
+xelab.*
+xvlog.*
+xvhdl.*
+obj_dir/
+work/
+transcript
+modelsim.ini
+a.out
+
+# ---------- Python ----------
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---------- Editors and OS ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# ---------- Scratch ----------
+tmp/
+scratch/
